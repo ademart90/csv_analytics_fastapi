@@ -51,5 +51,5 @@ def test_valid_query():
         ]
     }
     response = client.post("/query", json=payload)
-    assert response.status_code == 400
+    assert response.status_code == 200
 
